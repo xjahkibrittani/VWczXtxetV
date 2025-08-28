@@ -1,0 +1,20 @@
+import random
+
+dice_rolls = []
+for _ in range(10):
+    roll = random.randint(1, 6)
+    dice_rolls.append(roll)
+
+print("Dice rolls:", dice_rolls)
+
+total = sum(dice_rolls)
+print("Total sum of dice rolls:", total)
+
+average = total / len(dice_rolls)
+print("Average of dice rolls:", average)
+
+max_roll = max(dice_rolls)
+print("Max roll:", max_roll)
+
+min_roll = min(dice_rolls)
+print("Min roll:", min_roll)
